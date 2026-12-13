@@ -326,6 +326,7 @@ Explore ready-made architectures to learn PKM workflows by example.
 * **[Obsidian Template Hub](https://github.com/groepl/Obsidian-Templates)** — Community repository of templates for daily logs, book notes, meeting minutes, and Zettelkasten cards.
 * **[SlRvb's MediaDB & Journaling Setups](https://github.com/SlRvb/Obsidian--ITS-Theme)** — Worked examples for tracking movies, games, books, and daily journals.
 * **[Cyanvoxel's Starter Vault](https://github.com/cyanvoxel/obsidian-starter-vault)** — Starter vault with companion CSS snippets for a polished out-of-the-box setup.
+* **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — Starter vault run by AI coding agents (Claude Code, Cursor, Kiro, Gemini CLI, Codex) with 49 skills for braindump capture, daily briefs, weekly reviews, a people CRM, and knowledge consolidation.
 
 ---
 
