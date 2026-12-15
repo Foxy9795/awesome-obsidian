@@ -325,6 +325,7 @@ Explore ready-made architectures to learn PKM workflows by example.
 * **[Kepano's Obsidian Vault](https://stephango.com/vault)** `⭐` — Minimalist, folder-light reference vault by Obsidian CEO Steph Ango demonstrating properties, Bases, and evergreen notes.
 * **[Linking Your Thinking (LYT) Kit](https://www.linkingyourthinking.com/lyt-kit)** — Nick Milo's hands-on starter vault teaching Maps of Content (MOCs) and fluid note organization.
 * **[PARA Starter Kit](https://github.com/cotemaxime/obsidian-para-starter-kit)** — Pre-built vault structured around Tiago Forte's *Projects, Areas, Resources, Archives* framework.
+* **[Obsidian Business OS](https://github.com/incredible-one/obsidian-business-os)** — MIT-licensed plain-Markdown starter vault for company operations (rules, rate card, clients, projects, overdue invoice tracking, month-end close, routines, and templates) with zero required third-party plugins.
 * **[Obsidian Template Hub](https://github.com/groepl/Obsidian-Templates)** — Community repository of templates for daily logs, book notes, meeting minutes, and Zettelkasten cards.
 * **[SlRvb's MediaDB & Journaling Setups](https://github.com/SlRvb/Obsidian--ITS-Theme)** — Worked examples for tracking movies, games, books, and daily journals.
 * **[Cyanvoxel's Starter Vault](https://github.com/cyanvoxel/obsidian-starter-vault)** — Starter vault with companion CSS snippets for a polished out-of-the-box setup.
