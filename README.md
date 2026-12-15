@@ -88,6 +88,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Toggl Track](https://github.com/mcndt/obsidian-toggl-track)** — Start, stop, and report Toggl time entries directly from Obsidian.
 * **[Supercharged Links](https://github.com/mdelobelle/obsidian-supercharged-links)** — Style internal links dynamically with icons and colors based on the target note's YAML properties or tags.
 * **[TaskNotes](https://github.com/callumalpass/tasknotes)** — Note-based task management where every task is its own Markdown note, with Bases-powered list, Kanban, and calendar views plus Pomodoro and time tracking.
+* **[Kiri Focus Timer](https://github.com/kiriproject/kiri-obsidian-plugin)** — Sidebar focus timer for tasks in your notes, with breaks, locally generated brown, pink or white noise and a focus log in the daily note.
 
 ### Calendar & Daily Notes
 
