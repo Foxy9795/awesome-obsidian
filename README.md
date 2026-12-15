@@ -99,6 +99,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Tracker](https://github.com/pyrochlore/obsidian-tracker)** — Collect numeric metrics or habit occurrences from notes and plot line charts, bar graphs, and heatmaps.
 * **[Chronology](https://github.com/Canna71/obsidian-chronology)** — Browse your vault's created and modified notes along an interactive timeline.
 * * **[Calendar Plus](https://github.com/mattmaiorana/calendar-plus)** — Actively maintained evolution of the Calendar plugin with extended features.
+* **[Vault Wrapped 2026](https://github.com/Dreamt-Deer-Waking-Fish/vault-wrapped-2026)** — Generate a 100% local, zero-telemetry 2026 year-in-review dashboard with a 52-week writing heatmap, bilingual Latin+CJK word counting, writer archetype, and 1-click 1080×1350 PNG summary card export (desktop & mobile).
 
 ### Knowledge Management & PKM
 
